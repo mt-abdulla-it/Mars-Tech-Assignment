@@ -35,9 +35,9 @@ Mars-Tech-Assignment/
 | # | Assignment | Details | Link |
 |---|---|---|---|
 | 01 | **Loop Statements** | 10 C pattern programs + Ubuntu terminal output screenshots | [View Folder](./Cyber%20Security/Assignment%2001%20-%20C%20Programming%20with%20Loop%20Statement) |
-| 03 | **C Programming** | Core C programming tasks & output verification | [View Folder](./Cyber%20Security/Assignment%2003) |
-| 04 | **C Programming** | Multi-question C problem solving (Q1–Q4) | [View Folder](./Cyber%20Security/Assignment%2004) |
-| OOP | **OOP in C** | Object-oriented patterns implemented in C | [View Folder](./Cyber%20Security/OOP) |
+| 02 | **C Programming** | Core C programming tasks & output verification | [View Folder](./Cyber%20Security/Assignment%2003) |
+| 03 | **C Programming** | Multi-question C problem solving (Q1–Q4) | [View Folder](./Cyber%20Security/Assignment%2004) |
+| 04 | **OOP in C** | Object-oriented patterns implemented in C | [View Folder](./Cyber%20Security/OOP) |
 
 ### 🐘 PHP Web Applications
 | # | Assignment | Focus | Link |
